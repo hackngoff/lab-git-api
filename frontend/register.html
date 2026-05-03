@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura News | Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-shell">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1 class="auth-title">Aura News</h1>
+                <p class="auth-subtitle">Crie seu cadastro para acompanhar notícias com estilo e organização.</p>
+            </div>
+            <form id="register-form" class="auth-form">
+                <div class="form-group">
+                    <label for="reg-name">Nome completo</label>
+                    <input type="text" id="reg-name" required placeholder="Seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">E-mail</label>
+                    <input type="email" id="reg-email" required placeholder="seu@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Senha</label>
+                    <input type="password" id="reg-password" required placeholder="••••••••">
+                </div>
+                <div class="form-group">
+                    <label for="reg-confirm">Confirme a senha</label>
+                    <input type="password" id="reg-confirm" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn btn-primary">Criar conta</button>
+            </form>
+            
+            <p class="auth-footer-text">
+                Já tem cadastro? <a href="login.html" class="auth-link">Entrar</a>
+            </p>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
